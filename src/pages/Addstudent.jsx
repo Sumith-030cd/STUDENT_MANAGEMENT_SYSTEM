@@ -2,6 +2,7 @@ import React,{useState} from 'react'
 import Navbar from '../components/Navbar'
 import axios from 'axios'
 import { toast } from 'react-toastify'
+import { useNavigate } from 'react-router-dom'
 
 
 const Addstudent = () => {
@@ -10,6 +11,7 @@ const Addstudent = () => {
      const [mobile,setMobile]=useState("")
      const [department,setDepartment]=useState("")
      const [course,setCourse]=useState("")
+     const navigate= useNavigate()
 
      function handlefroum(e){
       e.preventDefault()
@@ -22,6 +24,7 @@ const Addstudent = () => {
         setMobile("")
         setDepartment("")
         setCourse("")
+        navigate("/viewstudent")
       })
       .catch(err=>toast.error("Failed to Add.....:("))
      }

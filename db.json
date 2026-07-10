@@ -5,7 +5,7 @@
       "email": "devin@gmail.com",
       "mobile": "23456789",
       "department": "cse",
-      "course": "testing",
+      "course": "development",
       "id": "1qcmayCmxKM"
     },
     {
@@ -23,6 +23,14 @@
       "department": "jiji",
       "course": "jjljlj",
       "id": "0BLz7FKZB_Q"
+    },
+    {
+      "name": "adkkj",
+      "email": "qkkwda",
+      "mobile": "123456",
+      "department": "cse",
+      "course": "test",
+      "id": "M-eKcv6ZE4c"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
